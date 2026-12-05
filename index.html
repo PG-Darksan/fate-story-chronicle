@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fate Chronicle — Fateシリーズ 時系列ストーリー完全解説アーカイブ</title>
+  <meta
+    name="description"
+    content="Fate/stay night・Zero・Grand Order（FGO 第1部〜第2部終章）・EXTRA・Apocrypha・プリズマ☆イリヤ・strange Fake・Prototype・Samurai Remnantなど、全8大シリーズ・42章のストーリーを世界線分岐図と時系列順で徹底解説するアーカイブサイト。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fate Chronicle — Fateシリーズ 時系列ストーリー完全解説アーカイブ" />
+  <meta
+    property="og:description"
+    content="全8大シリーズ・42章のFateストーリーを世界線分岐図と作中時系列順でわかりやすく徹底解説。ネタバレ保護切替・履修チェック・横断年表・用語辞典付き。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/fate-story-chronicle/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/fate-story-chronicle/assets/hero-astrolabe.jpg" />
+  <link rel="canonical" href="https://pg-darksan.github.io/fate-story-chronicle/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <!-- Sticky Archival Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="Fate Chronicle トップへ戻る">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">FATE CHRONICLE</span>
+          <span class="brand-sub">Fateシリーズ 時系列ストーリー編纂書</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#divergence">世界線分岐図</a>
+        <a href="#series">シリーズ別時系列</a>
+        <a href="#master-timeline">横断年表</a>
+        <a href="#guide">おすすめ履修順</a>
+        <a href="#glossary">用語辞典</a>
+      </nav>
+
+      <div class="header-utilities">
+        <a
+          class="header-vc"
+          href="#visitor-counter"
+          title="来客数カウンター詳細へ移動"
+          aria-label="累計来客数"
+        >
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-vc-label">来客数</span>
+          <span class="header-vc-num" id="header-visitor-count">-----</span>
+        </a>
+
+        <button
+          type="button"
+          class="spoiler-toggle-btn"
+          id="global-spoiler-toggle"
+          aria-pressed="false"
+          title="物語の核心・結末ネタバレ欄の一括開閉を切り替えます"
+        >
+          <span aria-hidden="true">🔒</span>
+          <span class="toggle-text-full">核心ネタバレ保護中</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="メニューを開く"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="#divergence">世界線分岐図</a>
+        <a href="#series">シリーズ別時系列</a>
+        <a href="#master-timeline">全シリーズ横断年表</a>
+        <a href="#guide">おすすめ履修順</a>
+        <a href="#glossary">基礎用語辞典</a>
+        <a href="#visitor-counter">来客数カウンター</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Frontispiece -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">TYPE-MOON CHRONOLOGICAL COMPENDIUM · 1651–2030s</p>
+          <h1 class="hero-title">Fateシリーズの全物語を、シリーズ毎・時系列順に解き明かす。</h1>
+          <p class="hero-lead">
+            冬木本編（Zero／stay night／エルメロイII世）から、Fate/Grand Order（第1部〜第2部終章）、EXTRA、Apocrypha、プリズマ☆イリヤ、strange Fake、Prototype、江戸のSamurai Remnantまで。複雑に枝分かれした8つの並行世界を「分岐点」と「作中年代」で整理し、核心ネタバレの保護切替付きで体系的に解説します。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#series">シリーズ別・時系列解説を読む</a>
+            <a class="btn btn-secondary" href="#divergence">まず世界線分岐図を見る</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div>
+              <div class="hero-stat-value">8 大系統</div>
+              <div class="hero-stat-label">並行世界・シリーズ分類</div>
+            </div>
+            <div>
+              <div class="hero-stat-value" id="hero-total-chapters">42 章</div>
+              <div class="hero-stat-label">作中時系列ストーリー解説</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">1651–2030s</div>
+              <div class="hero-stat-label">江戸〜近未来＋FGO全史</div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-art-frame">
+          <div class="hero-art-inner">
+            <img
+              class="hero-art-img"
+              src="./assets/hero-astrolabe.jpg"
+              width="1376"
+              height="768"
+              alt="聖杯と天球儀から並行世界の星図が枝分かれする挿絵"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption class="hero-art-caption">
+            <span>FIG. 00 — 聖杯の天球儀と並行世界分岐の概念図</span>
+            <span class="progress-inline" id="hero-progress-readout">履修チェック: 0 / 42</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive Worldline Divergence Map -->
+    <section class="section" id="divergence">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01 · PARALLEL WORLDLINE CARTOGRAPHY</p>
+            <h2 class="section-title">Fateシリーズ 世界線分岐マップ</h2>
+            <p class="section-desc">
+              Fateが「難解」と言われる最大の理由は、1本の直線ではなく<strong>歴史の分岐点ごとに独立した並行世界</strong>になっている点にあります。まずは下の分岐図で全体像を掴み、気になるシリーズをクリックして時系列解説へ進んでください。
+            </p>
+          </div>
+        </div>
+
+        <div class="divergence-shell">
+          <div class="divergence-toolbar">
+            <p class="divergence-hint">右側の各シリーズボックスをクリックすると、その世界線の時系列ストーリー解説へ切り替わります。</p>
+            <div class="divergence-legend" aria-label="分岐線の凡例">
+              <span class="legend-item"><span class="legend-swatch" style="background:#9b2226;"></span>冬木・第三次分岐系</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#1f4c6b;"></span>FGO 独自世界線</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#9a5b13;"></span>ムーンセル・月世界</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#2d5a42;"></span>原典・独立時代系</span>
+            </div>
+          </div>
+
+          <div class="divergence-svg-wrap">
+            <svg
+              class="divergence-svg"
+              viewBox="0 0 1120 564"
+              role="img"
+              aria-label="Fateシリーズ8大世界線の分岐関係図"
+            >
+              <!-- Connecting Branches (Clean Cartographic Bezier Paths) -->
+              <g fill="none" stroke-width="1.8" stroke-linecap="round">
+                <!-- Root to Divergence Hubs -->
+                <path d="M 200 282 C 228 282, 224 105, 252 105" stroke="#9b2226" />
+                <path d="M 200 282 C 228 282, 228 313, 252 313" stroke="#1f4c6b" />
+                <path d="M 200 282 C 228 282, 224 379, 252 379" stroke="#9a5b13" />
+                <path d="M 200 282 C 228 282, 224 475, 252 475" stroke="#2d5a42" />
+
+                <!-- Hub A (Fuyuki 3rd HGW) -> 4 series -->
+                <path d="M 468 105 C 498 105, 496 49, 530 49" stroke="#9b2226" />
+                <path d="M 468 105 C 498 105, 498 115, 530 115" stroke="#7b2d26" />
+                <path d="M 468 105 C 498 105, 496 181, 530 181" stroke="#a63d40" />
+                <path d="M 468 105 C 498 105, 496 247, 530 247" stroke="#3d405b" />
+
+                <!-- Hub B (FGO) -> FGO -->
+                <path d="M 468 313 L 530 313" stroke="#1f4c6b" />
+
+                <!-- Hub C (EXTRA) -> EXTRA -->
+                <path d="M 468 379 L 530 379" stroke="#9a5b13" />
+
+                <!-- Hub D (Prototype & Standalone) -> 2 series -->
+                <path d="M 468 475 C 498 475, 498 445, 530 445" stroke="#2d5a42" />
+                <path d="M 468 475 C 498 475, 498 511, 530 511" stroke="#5e4b2c" />
+              </g>
+
+              <!-- Root Node -->
+              <g>
+                <rect x="20" y="224" width="180" height="116" rx="6" fill="#1b1815" />
+                <text x="110" y="255" text-anchor="middle" fill="#ddb86b" font-family="JetBrains Mono, monospace" font-size="10.5" letter-spacing="1.2">FOUNDATION</text>
+                <text x="110" y="281" text-anchor="middle" fill="#f7f3ea" font-family="Shippori Mincho, serif" font-size="15.5" font-weight="700">TYPE-MOON 世界</text>
+                <text x="110" y="303" text-anchor="middle" fill="#d9d1c2" font-family="Noto Sans JP, sans-serif" font-size="11.5">英霊の座・聖杯の理</text>
+                <text x="110" y="322" text-anchor="middle" fill="#b7ae9e" font-family="Noto Sans JP, sans-serif" font-size="10.5">並行世界の共通基盤</text>
+              </g>
+
+              <!-- Divergence Hub A -->
+              <g>
+                <rect x="252" y="72" width="216" height="66" rx="5" fill="#ede6d7" stroke="rgba(26,23,20,0.18)" />
+                <text x="266" y="94" fill="#9b2226" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">BRANCH A · 1800s–1930s</text>
+                <text x="266" y="114" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="13.5" font-weight="700">冬木・第三次聖杯戦争の分岐</text>
+                <text x="266" y="130" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="10.5">汚染・強奪・未然阻止・模倣</text>
+              </g>
+
+              <!-- Divergence Hub B -->
+              <g>
+                <rect x="252" y="285" width="216" height="56" rx="5" fill="#ede6d7" stroke="rgba(26,23,20,0.18)" />
+                <text x="266" y="305" fill="#1f4c6b" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">BRANCH B · 2004 FUYUKI</text>
+                <text x="266" y="324" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="13.5" font-weight="700">2004年・初の冬木戦＆カルデア</text>
+              </g>
+
+              <!-- Divergence Hub C -->
+              <g>
+                <rect x="252" y="351" width="216" height="56" rx="5" fill="#ede6d7" stroke="rgba(26,23,20,0.18)" />
+                <text x="266" y="371" fill="#9a5b13" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">BRANCH C · 1970s MANA LOSS</text>
+                <text x="266" y="390" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="13.5" font-weight="700">地球魔力枯渇 ＆ 月の電脳空間</text>
+              </g>
+
+              <!-- Divergence Hub D -->
+              <g>
+                <rect x="252" y="444" width="216" height="62" rx="5" fill="#ede6d7" stroke="rgba(26,23,20,0.18)" />
+                <text x="266" y="464" fill="#2d5a42" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">BRANCH D · INDEPENDENT</text>
+                <text x="266" y="484" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="13.5" font-weight="700">東京原典 ＆ 江戸・昭和・近未来</text>
+                <text x="266" y="499" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="10.5">独自ルール・単独完結系</text>
+              </g>
+
+              <!-- 8 Clickable Series Cards (w=570, ample right margin before chapter badge) -->
+              <!-- 1: Fuyuki -->
+              <g class="tree-node is-selected" data-series="fuyuki" tabindex="0" role="button" aria-pressed="true">
+                <rect class="node-card" x="530" y="22" width="570" height="54" rx="5" />
+                <rect x="530" y="22" width="6" height="54" rx="2" fill="#9b2226" />
+                <text x="550" y="44" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">I. 冬木・stay night 本編系</text>
+                <text x="550" y="64" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">1800s–2010s · Zero → 事件簿 → FSN 3ルート → hollow → 冒険</text>
+                <text x="1084" y="53" text-anchor="end" fill="#9b2226" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">9章 →</text>
+              </g>
+
+              <!-- 2: Apocrypha -->
+              <g class="tree-node" data-series="apocrypha" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="88" width="570" height="54" rx="5" />
+                <rect x="530" y="88" width="6" height="54" rx="2" fill="#7b2d26" />
+                <text x="550" y="110" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">IV. Fate/Apocrypha 系</text>
+                <text x="550" y="130" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">1930s–2000s · 第三次大聖杯強奪 / ルーマニア 黒赤14騎 聖杯大戦</text>
+                <text x="1084" y="119" text-anchor="end" fill="#7b2d26" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">4章 →</text>
+              </g>
+
+              <!-- 3: Prisma -->
+              <g class="tree-node" data-series="prisma" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="154" width="570" height="54" rx="5" />
+                <rect x="530" y="154" width="6" height="54" rx="2" fill="#a63d40" />
+                <text x="550" y="176" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">V. プリズマ☆イリヤ 系</text>
+                <text x="550" y="196" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">1994–2004 · 第四次未然阻止 / 無印 → ツヴァイ → 雪下の誓い → ドライ</text>
+                <text x="1084" y="185" text-anchor="end" fill="#a63d40" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">5章 →</text>
+              </g>
+
+              <!-- 4: Strange Fake -->
+              <g class="tree-node" data-series="strangefake" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="220" width="570" height="54" rx="5" />
+                <rect x="530" y="220" width="6" height="54" rx="2" fill="#3d405b" />
+                <text x="550" y="242" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">VI. Fate/strange Fake 系</text>
+                <text x="550" y="262" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">2000s後半–2009 · 米国スノーフィールド 偽りと真の聖杯戦争</text>
+                <text x="1084" y="251" text-anchor="end" fill="#3d405b" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">3章 →</text>
+              </g>
+
+              <!-- 5: FGO -->
+              <g class="tree-node" data-series="fgo" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="286" width="570" height="54" rx="5" />
+                <rect x="530" y="286" width="6" height="54" rx="2" fill="#1f4c6b" />
+                <text x="550" y="308" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">II. Fate/Grand Order（FGO）系</text>
+                <text x="550" y="328" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">2004–2025＋全史 · 第1部 → 1.5部 → 第2部異聞帯 → 奏章 → 終章</text>
+                <text x="1084" y="317" text-anchor="end" fill="#1f4c6b" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">8章 →</text>
+              </g>
+
+              <!-- 6: EXTRA -->
+              <g class="tree-node" data-series="extra" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="352" width="570" height="54" rx="5" />
+                <rect x="530" y="352" width="6" height="54" rx="2" fill="#9a5b13" />
+                <text x="550" y="374" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">III. Fate/EXTRA・ムーンセル系</text>
+                <text x="550" y="394" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">1970s–2030s · EXTRA / CCC / Last Encore / EXTELLA / LINK</text>
+                <text x="1084" y="383" text-anchor="end" fill="#9a5b13" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">6章 →</text>
+              </g>
+
+              <!-- 7: Prototype -->
+              <g class="tree-node" data-series="prototype" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="418" width="570" height="54" rx="5" />
+                <rect x="530" y="418" width="6" height="54" rx="2" fill="#2d5a42" />
+                <text x="550" y="440" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">VII. Fate/Prototype 原典系</text>
+                <text x="550" y="460" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">1991–1999 · 東京聖杯戦争 / 蒼銀のフラグメンツ → Prototype → Labyrinth</text>
+                <text x="1084" y="449" text-anchor="end" fill="#2d5a42" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">3章 →</text>
+              </g>
+
+              <!-- 8: Standalone -->
+              <g class="tree-node" data-series="standalone" tabindex="0" role="button" aria-pressed="false">
+                <rect class="node-card" x="530" y="484" width="570" height="54" rx="5" />
+                <rect x="530" y="484" width="6" height="54" rx="2" fill="#5e4b2c" />
+                <text x="550" y="506" fill="#1a1714" font-family="Shippori Mincho, serif" font-size="14.5" font-weight="700">VIII. 時代劇・独立・日常系</text>
+                <text x="550" y="526" fill="#5b5449" font-family="Noto Sans JP, sans-serif" font-size="11">1651江戸–近未来 · Samurai Remnant / Redline / Requiem / 衛宮ごはん</text>
+                <text x="1084" y="515" text-anchor="end" fill="#5e4b2c" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">4章 →</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="divergence-detail-bar">
+            <p class="divergence-detail-text" id="divergence-detail-text"></p>
+            <button type="button" class="btn btn-secondary" id="divergence-jump-btn">このシリーズの時系列解説を読む ↓</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Series-by-Series Chronological Story Guide -->
+    <section class="section section-alt" id="series">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">02 · CHRONOLOGICAL STORY ARCHIVE BY SERIES</p>
+            <h2 class="section-title">シリーズ別・時系列ストーリー完全解説</h2>
+            <p class="section-desc">
+              8つのシリーズタブを切り替えて、それぞれの世界線における物語の展開を<strong>作中年代順（または発表順）</strong>に読み解けます。各章の「物語の核心・結末」欄はネタバレ保護されており、読みたい箇所だけ個別に開くことも可能です。
+            </p>
+          </div>
+        </div>
+
+        <div class="series-tabs" id="series-tabs" role="tablist" aria-label="Fateシリーズを選択"></div>
+
+        <div class="series-overview" id="series-overview"></div>
+
+        <div class="chronicle-spine" id="chronicle-spine" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 1: HisatorNotebook (PR · 広告) -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner">
+          <div class="sponsor-logo-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="72"
+              height="72"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">複雑な作品年表・設定考察・視聴ログ・資料PDFを、1つのマップとノートに整理。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接ペン書き込み・広告なしの集中動画視聴・3大AI（ChatGPT / Gemini / Claude）連携・マルチ画面分割を1つに統合したオールインワン・ワークスペース。Fateのような壮大な世界線や伏線メモ、学習・仕事の知識整理に最適です。
+            </p>
+            <ul class="sponsor-points">
+              <li>思考が広がる階層マインドマップ ＆ 2〜4画面分割</li>
+              <li>PDF直接書き込み ＆ Markdown / Office 編集</li>
+              <li>ChatGPT・Gemini・Claude をAPIキー不要で連携</li>
+              <li>広告なしの集中YouTube動画視聴 ＆ クラウド同期</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta-col">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトへ ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Section 3: Cross-Series Master Chronological Table -->
+    <section class="section" id="master-timeline">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03 · CROSS-SERIES MASTER TIMELINE</p>
+            <h2 class="section-title">全シリーズ横断・作中年代順マスター年表</h2>
+            <p class="section-desc">
+              1651年の慶安江戸から2030年代の月面電脳空間まで、全8シリーズ・42章を<strong>作中年代の古い順</strong>に一望できる横断索引です。作品名・英霊名・キーワードで即座に検索し、該当ストーリー解説へジャンプできます。
+            </p>
+          </div>
+        </div>
+
+        <div class="master-toolbar">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="master-search-input"
+              class="search-input"
+              placeholder="作品名・キャラクター・時代で検索（例：ギルガメッシュ, 2004, 異聞帯, 江戸）"
+              aria-label="全シリーズ横断年表を検索"
+            />
+          </div>
+          <span class="mono" id="master-count-label" style="font-size:0.83rem;color:var(--ink-muted);">42 / 42 項目表示中</span>
+        </div>
+
+        <div class="filter-pills" id="master-filter-pills" role="group" aria-label="シリーズで絞り込む"></div>
+
+        <div class="master-table-wrap">
+          <table class="master-table">
+            <thead>
+              <tr>
+                <th scope="col">作中年代</th>
+                <th scope="col">シリーズ系統</th>
+                <th scope="col">作品・ストーリー章</th>
+                <th scope="col">主な登場人物・英霊</th>
+                <th scope="col">詳細</th>
+              </tr>
+            </thead>
+            <tbody id="master-timeline-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Recommended Entry Routes -->
+    <section class="section section-alt" id="guide">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">04 · RECOMMENDED ENTRY ROUTES</p>
+            <h2 class="section-title">目的別・おすすめ履修順ガイド</h2>
+            <p class="section-desc">
+              「時系列どおりに『Zero』から観るべき？ それとも『stay night』から？」――迷いやすい履修順を、あなたの目的に合わせて4つの最適ルートで整理しました。
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-tabs" id="guide-tabs" role="tablist" aria-label="目的別おすすめルート"></div>
+        <div id="guide-panel"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Essential Fate Glossary -->
+    <section class="section" id="glossary">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">05 · ESSENTIAL MAGECRAFT GLOSSARY</p>
+            <h2 class="section-title">物語理解が深まる Fate基礎用語辞典</h2>
+            <p class="section-desc">
+              聖杯戦争・英霊・固有結界・剪定事象・異聞帯・ムーンセルなど、全シリーズ共通で登場する重要キーワード16語を簡潔に解説しています。
+            </p>
+          </div>
+        </div>
+
+        <div class="master-toolbar" style="margin-bottom:20px;">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="glossary-search-input"
+              class="search-input"
+              placeholder="用語・英語名で絞り込み（例：宝具, 剪定, アンリマユ, 時計塔）"
+              aria-label="Fate基礎用語辞典を検索"
+            />
+          </div>
+          <span class="mono" id="glossary-count-label" style="font-size:0.83rem;color:var(--ink-muted);">16 / 16 語</span>
+        </div>
+
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 2: Compact Pre-Footer PR Strip -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="48"
+              height="48"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-copy">
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3>HisatorNotebook — マップもノートも動画も 1 つに</h3>
+              <p>
+                Windows / Android 対応のオールインワンAIノートアプリ。設定考察マップ・視聴メモ・資格学習・動画整理まで無料で試せます。
+              </p>
+            </div>
+          </div>
+          <a
+            class="btn btn-primary"
+            id="ad-footer-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer & Full Live Visitor Counter Panel -->
+  <footer class="site-footer" id="visitor-counter">
+    <div class="container">
+      <section class="vc-panel" aria-label="来客数カウンター">
+        <div class="vc-panel-head">
+          <h2 class="vc-panel-title">来客数カウンター（Archive Visitor Counter）</h2>
+          <span class="vc-status-badge">
+            <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+            <span id="vc-status-text">集計データを取得中…</span>
+          </span>
+        </div>
+
+        <div class="vc-metrics">
+          <div class="vc-metric-box">
+            <div class="vc-metric-label">
+              <span>累計来客数（全訪問者）</span>
+              <span class="mono">TOTAL</span>
+            </div>
+            <div class="vc-metric-val" id="footer-visitor-total">------</div>
+            <div class="vc-metric-sub">全訪問者の累計アクセス数（同一セッション重複除外）</div>
+          </div>
+
+          <div class="vc-metric-box">
+            <div class="vc-metric-label">
+              <span>本日の来客数</span>
+              <span class="mono" id="vc-today-date">----</span>
+            </div>
+            <div class="vc-metric-val" id="footer-visitor-today">---</div>
+            <div class="vc-metric-sub">日本標準時（JST）基準の本日のアクセス数</div>
+          </div>
+
+          <div class="vc-metric-box">
+            <div class="vc-metric-label">
+              <span>あなたの訪問回数</span>
+              <span class="mono">THIS BROWSER</span>
+            </div>
+            <div class="vc-metric-val" id="footer-visitor-personal">1 回目</div>
+            <div class="vc-metric-sub">お使いのブラウザに記録された来訪カウント</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer-bottom">
+        <div>
+          <strong class="serif" style="color:#fff;font-size:0.98rem;">FATE CHRONICLE — Fateシリーズ時系列ストーリー完全解説アーカイブ</strong>
+          <p class="footer-disclaimer">
+            ※ 本サイトは非公式のファン解説・年表アーカイブです。『Fate』シリーズおよび関連作品の著作権・商標権は TYPE-MOON ならびに各制作会社・権利元様に帰属します。内容には一部作品の結末解説（ネタバレ保護切替付き）が含まれます。
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#divergence">世界線分岐図</a>
+          <a href="#series">シリーズ別年表</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+          <a href="https://github.com/PG-Darksan/fate-story-chronicle" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

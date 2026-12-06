@@ -1,6 +1,6 @@
 # Fate Chronicle — Fateシリーズ 時系列ストーリー完全解説アーカイブ
 
-**公開URL（GitHub Pages）**: https://pg-darksan.github.io/fate-story-chronicle/
+**公開URL（GitHub Pages）**: https://fate-story-chronicle.hisator-notebook.com/
 
 『Fate/stay night』『Fate/Zero』『Fate/Grand Order（第1部〜第2部終章）』『Fate/EXTRA』『Fate/Apocrypha』『プリズマ☆イリヤ』『Fate/strange Fake』『Fate/Prototype』『Fate/Samurai Remnant』など、全8大シリーズ・42章のストーリーを**世界線分岐図**と**作中時系列順**で徹底解説する静的Webアーカイブサイトです。
 

@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://fate-story-chronicle.hisator-notebook.com/sitemap.xml

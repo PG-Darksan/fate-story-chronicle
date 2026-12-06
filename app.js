@@ -485,7 +485,7 @@
       tbody.innerHTML = `
         <tr>
           <td colspan="5" class="empty-state">
-            該当する作品・時代が見つかりませんでした。検索語やシリーズ絞り込みを変更してください。
+            該当する作品・時代なし。検索語やシリーズ絞り込みを変更
           </td>
         </tr>
       `;
@@ -620,7 +620,7 @@
     }
 
     if (list.length === 0) {
-      gridEl.innerHTML = `<div class="empty-state" style="grid-column:1 / -1;">該当する用語が見つかりませんでした。</div>`;
+      gridEl.innerHTML = `<div class="empty-state" style="grid-column:1 / -1;">該当する用語なし</div>`;
       return;
     }
 
